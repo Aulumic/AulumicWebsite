@@ -116,7 +116,7 @@
       </div>
       <div class="card">
         <h3>Sound tools</h3>
-        <p>Gapless playback between tracks. ReplayGain with a built-in scanner, automatic headroom against clipping, a high-quality resampler and an EQ: a 5-band EQ, or a parametric EQ that imports headphone and room correction profiles from AutoEq, Equalizer APO and Room EQ Wizard, with crossfeed for headphones. Each of them can be switched off. Aulumic Converter, in the same download, converts music files to FLAC, WAV, AIFF, DSF or APE.</p>
+        <p>Gapless playback between tracks. ReplayGain with a built-in scanner, automatic headroom against clipping, a high-quality resampler of its own and an EQ: a 5-band EQ, or a parametric EQ that imports headphone and room correction profiles from AutoEq, Equalizer APO and Room EQ Wizard, with crossfeed for headphones. Each of them can be switched off. Aulumic Converter, in the same download, converts music files to FLAC, WAV, AIFF, DSF or APE.</p>
       </div>
       <div class="card">
         <h3>Library and playlists</h3>
@@ -150,20 +150,24 @@
         <figcaption>Classical music: the movements of each work under a heading.</figcaption>
       </figure>
       <figure class="shot">
-        <a href="img/53-full-screen.png"><img src="img/53-full-screen.png" width="1920" height="1080" loading="lazy" alt="The full screen view with a large cover"></a>
-        <figcaption>The full screen view.</figcaption>
+        <a href="img/53-full-screen.png"><img src="img/53-full-screen.png" width="1920" height="1080" loading="lazy" alt="The full screen view with a large cover, on a background in the colours of the cover"></a>
+        <figcaption>The full screen view, in the colours of the cover.</figcaption>
       </figure>
       <figure class="shot">
-        <a href="img/24-prefs-8-remote.png"><img src="img/24-prefs-8-remote.png" width="1350" height="1065" loading="lazy" alt="Preferences with the settings of the remote control and its QR code"></a>
-        <figcaption>The remote control is switched on in Preferences; a phone connects by its QR code.</figcaption>
+        <a href="img/24-prefs-10-remote.png"><img src="img/24-prefs-10-remote.png" width="1350" height="1065" loading="lazy" alt="The Remote control page of Preferences with its QR code"></a>
+        <figcaption>The remote control has its own page in Preferences; a phone connects by its QR code.</figcaption>
+      </figure>
+      <figure class="shot">
+        <a href="img/24-prefs-6-resampler.png"><img src="img/24-prefs-6-resampler.png" width="1350" height="1065" loading="lazy" alt="The Resampler page of Preferences: quality, upsampling and downsampling phase, bandwidth and anti-aliasing"></a>
+        <figcaption>The resampler: five qualities, three phases, bandwidth and anti-aliasing.</figcaption>
       </figure>
       <figure class="shot small">
         <a href="img/44-signal-path.png"><img src="img/44-signal-path.png" width="705" height="726" loading="lazy" alt="The Signal Path window listing every stage from the file to the DAC"></a>
         <figcaption>The Signal Path: every stage between the file and the DAC.</figcaption>
       </figure>
       <figure class="shot small">
-        <a href="img/58-equalizer.png"><img src="img/58-equalizer.png" width="948" height="954" loading="lazy" alt="The EQ window: the parametric EQ with a headphone profile, its curve and its filters"></a>
-        <figcaption>The EQ with a headphone profile.</figcaption>
+        <a href="img/58-equalizer.png"><img src="img/58-equalizer.png" width="1008" height="954" loading="lazy" alt="The EQ window: the parametric EQ with a headphone profile, its curve and its filters"></a>
+        <figcaption>The EQ with a headphone profile and crossfeed.</figcaption>
       </figure>
       <figure class="shot small">
         <a href="img/54-mini-player.png"><img src="img/54-mini-player.png" width="630" height="168" loading="lazy" alt="The mini player"></a>
@@ -188,7 +192,7 @@
       </div>
       <div class="card">
         <h3>A resampler far below hearing</h3>
-        <p>When resampling is switched on, what it adds stays below -154 dB at the default quality, High, and below -203 dB at Ultra high when the player converts up within a rate family (44.1 kHz to 88.2 kHz and higher). The band from 20 Hz to 20 kHz comes out exactly as it went in, and its level is right to within 0.0012 dB.</p>
+        <p>Aulumic's own resampler converts up to 705.6 kHz, with five qualities and linear, intermediate or minimum phase. At the default quality, High, nothing it adds rises above -154 dB, below what 24-bit audio can hold. At Ultra high it stays below -203 dB when the player converts up within a rate family (44.1 kHz to 88.2 kHz and higher). Going up, nothing at all is added between 20 Hz and 20 kHz, and the level stays right to within 0.0012 dB. Its output agrees with libsoxr, a widely used resampler, to within 0.001 dB.</p>
       </div>
       <div class="card">
         <h3>PCM to DSD</h3>
