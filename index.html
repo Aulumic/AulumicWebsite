@@ -23,7 +23,7 @@
   "applicationCategory": "MultimediaApplication",
   "applicationSubCategory": "Music player",
   "operatingSystem": "Windows 10, Windows 11",
-  "softwareVersion": "1.1.0.36",
+  "softwareVersion": "1.1.0.37",
   "url": "https://aulumic.nl/",
   "downloadUrl": "https://github.com/Aulumic/AulumicNS/releases/latest",
   "screenshot": "https://aulumic.nl/img/02-dark-playing.png",
@@ -141,12 +141,12 @@
       </div>
       <div class="item">
         <h3>Sound tools</h3>
-        <p>Gapless playback between tracks. CDs made with pre-emphasis play as they should sound. ReplayGain with a built-in scanner, automatic headroom against clipping, a high-quality resampler of its own and an EQ: a 5-band EQ, or a parametric EQ that imports headphone and room correction profiles from AutoEq, Equalizer APO and Room EQ Wizard, with crossfeed for headphones. Each of them can be switched off. Aulumic Converter, in the same download, converts music files to FLAC, WAV, AIFF, DSF or APE.</p>
+        <p>Gapless playback between tracks. CDs made with pre-emphasis play as they should sound. ReplayGain with a built-in scanner, automatic headroom against clipping, a high-quality resampler of its own and an EQ: a 5-band EQ, or a parametric EQ that imports headphone and room correction profiles from AutoEq, Equalizer APO and Room EQ Wizard, with crossfeed for headphones. Each of them can be switched off. Aulumic Converter, in the same download, converts music files to FLAC, APE, ALAC, WAV, AIFF or DSF.</p>
       </div>
       <div class="item">
         <h3>Library and playlists</h3>
         <p>Browse the library as a tree of folders, artists, composers, albums and genres, or as album tiles with their covers. Search finds tracks across the whole library or in the playlist.</p>
-        <p>Playlists and user-defined auto-playlists can be grouped and sorted in different ways, with ratings, a tag editor, headings for classical works and a check that finds damaged files.</p>
+        <p>Playlists and user-defined auto-playlists can be grouped and sorted in different ways, with ratings, a tag editor, headings for classical works and a check that finds damaged files. A spectrogram shows the frequencies in a track.</p>
         <p>Artist Info shows a biography and a picture of each artist, from Wikipedia and Wikimedia Commons, without any account.</p>
       </div>
       <div class="item">
@@ -182,7 +182,7 @@
         <a href="img/53-full-screen.png"><img src="img/53-full-screen.png" width="1920" height="1080" loading="lazy" alt="The full screen view with a large cover, on a background in the colours of the cover"></a>
         <figcaption>The full screen view, in the colours of the cover.</figcaption>
       </figure>
-      <figure class="shot" data-name="Remote control">
+      <figure class="shot" data-name="Remote">
         <a href="img/24-prefs-10-remote.png"><img src="img/24-prefs-10-remote.png" width="1350" height="1032" loading="lazy" alt="The Remote control page of Preferences with its QR code"></a>
         <figcaption>The remote control has its own page in Preferences; a phone connects by its QR code.</figcaption>
       </figure>
@@ -197,6 +197,10 @@
       <figure class="shot" data-name="EQ">
         <a href="img/58-equalizer.png"><img src="img/58-equalizer.png" width="1008" height="837" loading="lazy" alt="The EQ window: the parametric EQ with a headphone profile, its curve and its filters"></a>
         <figcaption>The EQ with a headphone profile and crossfeed.</figcaption>
+      </figure>
+      <figure class="shot" data-name="Spectrogram">
+        <a href="img/67-spectrogram.png"><img src="img/67-spectrogram.png" width="1350" height="986" loading="lazy" alt="The Spectrogram window: the frequencies in a track from its start to its end, with a dashed line at the highest frequency of a CD"></a>
+        <figcaption>The spectrogram of a track.</figcaption>
       </figure>
       <figure class="shot" data-name="Mini player">
         <a href="img/54-mini-player.png"><img src="img/54-mini-player.png" width="630" height="168" loading="lazy" alt="The mini player"></a>
@@ -250,17 +254,17 @@
   <div class="wrap split">
     <div>
       <h2>Aulumic Converter</h2>
-      <p>A second program in the same download (AulumicConverter.exe). It converts all the music files that Aulumic can play into FLAC, WAV, AIFF, DSF or APE. FLAC and APE are lossless at every compression level: every sample comes back bit for bit.</p>
+      <p>A second program in the same download (AulumicConverter.exe). It converts all the music files that Aulumic can play into FLAC, APE, ALAC, WAV, AIFF or DSF. FLAC, APE and ALAC are lossless at every compression level: every sample comes back bit for bit.</p>
       <ul class="plain">
         <li>Optionally changes the sample rate or bit depth.</li>
         <li>Can convert PCM to DSD and back.</li>
-        <li>Copies tags and covers along; cue tracks become files of their own.</li>
+        <li>Copies tags, covers and booklets along; cue tracks become files of their own.</li>
         <li>Never changes or overwrites the files it converts.</li>
       </ul>
       <p>It can be used independently, or started from within Aulumic: right-click an album or a selection and choose Tools &gt; Convert to another format.</p>
     </div>
     <figure class="shot">
-      <a href="img/converter.png"><img src="img/converter.png" width="1770" height="1085" loading="lazy" alt="Aulumic Converter with an album in its list and the FLAC settings at the right"></a>
+      <a href="img/converter.png"><img src="img/converter.png" width="1770" height="1085" loading="lazy" alt="Aulumic Converter with an album in its list, what each file becomes, and the ALAC settings at the right"></a>
     </figure>
   </div>
 </section>
@@ -281,8 +285,8 @@
     </div>
     <!-- latest:start (written by UpdateVersion.ps1, do not edit by hand) -->
     <div class="latest">
-      <p class="latest-title"><strong>Latest version: 1.1.0.36</strong> <span>(22 December 2026)</span></p>
-      <p>This version gives the main window three layouts, rounded cards, six colour profiles and a choice of fonts. The library can fold into a narrow strip of icons, the playlist can be searched, and CDs made with pre-emphasis now sound as they should. <a href="https://github.com/Aulumic/AulumicNS/releases/tag/v1.1.0.36">All changes of this version</a></p>
+      <p class="latest-title"><strong>Latest version: 1.1.0.37</strong> <span>(25 December 2026)</span></p>
+      <p>Aulumic Converter can now make Apple Lossless files, is much faster with albums that get another sample rate, and shows beforehand what every file becomes. Aulumic itself can now show the spectrogram of a track, and Artist Info finds artists faster and more reliably. <a href="https://github.com/Aulumic/AulumicNS/releases/tag/v1.1.0.37">All changes of this version</a></p>
     </div>
     <!-- latest:end -->
     <ol class="steps">      <li>Download AulumicNS-&lt;version&gt;-win64.zip from the releases page.</li>
