@@ -168,6 +168,11 @@ section.band { background: var(--band); --dim: var(--band-dim); --line: color-mi
 .item .figure { color: var(--accent); }
 .figure small { font: 15px "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif; color: var(--dim); }
 .items + .items { margin-top: 44px; }
+
+/* The badge of a software list: one picture for each theme */
+.badge { margin: 44px 0 0; }
+.badge a { display: inline-block; }
+.badge img { width: 180px; height: auto; }
 @media (min-width: 1000px) {
   .items.five { grid-template-columns: repeat(6, 1fr); }
   .items.five .item { grid-column: span 2; }
